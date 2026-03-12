@@ -1,0 +1,104 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+table{
+    width: 100%;
+    height: 100vh;
+}
+
+
+td{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    width: 5%;
+    height: 7vh;
+}
+
+
+.borda{
+    border: solid;
+    transition: 0.3s ease;
+    
+}
+
+.borda:hover{
+    transform: scale(1.3);
+}
+
+.metaisdetransiçao
+{
+    background-color: rgb(192, 56, 121);
+}
+#metaisdetransicaoLegenda{
+    color: rgb(192, 56, 121); 
+}
+.naometal{
+    background-color: rgb(218, 139, 139);
+}
+
+#naometaisLegenda{
+    color:rgb(218, 139, 139);
+}
+
+
+
+.metaisalcalinosterrosos{
+    background-color: rgb(8, 117, 241);
+}
+#metaisalcalinosterrosos{
+    color:rgb(8, 117, 241);
+}
+
+.gasnobre{
+    background-color: rgb(41, 190, 128);
+}
+#gasnobreLegenda{
+    color:rgb(41, 190, 128);
+} 
+
+
+.halogenios{
+    background-color: rgb(158, 68, 117);
+}
+
+.halogenios{
+    background-color: rgb(158, 68, 117);
+}
+
+#halogeniosLegenda{
+    color: rgb(158, 68, 117);
+}
+
+.semimetais{
+    background-color: rgb(206, 250, 250);
+}
+
+
+#semimetaisLegenda{
+    color:rgb(218, 139, 139);
+}
+
+.metaisalcalinos{
+    background-color: rgb(255, 0, 0);
+}
+#AlcalínosLegenda {
+    color:rgb(255, 0, 0);
+}
+
+.outrosmetais{
+    background-color: rgb(151, 17, 228);
+
+}
+#OutrosMetaisLegenda{
+    color: rgb(151, 17, 228);
+}
+
+.Lantanídeos{ 
+    background-color: rgb(60, 25, 109);
+}
+
+.Acnídios{
+    background-color: rgb(209, 209, 52);
+}
